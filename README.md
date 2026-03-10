@@ -1,4 +1,5 @@
-﻿# Strategic Product Placement Analysis
+Author Deep Sachdeva
+ # Strategic Product Placement Analysis
 
 ## Overview
 
@@ -178,6 +179,7 @@ Empower store managers with data-driven insights for daily decisions. Provide ca
 - Category performance analysis and benchmarking
 
 ---
+
 
 
 
